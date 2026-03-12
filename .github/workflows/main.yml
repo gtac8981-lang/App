@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>StudyGroup</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+
+</head>
+
+<body>
+
+<h1>📚 StudyGroup</h1>
+
+<div id="login">
+
+<input id="email" placeholder="Email">
+<input id="senha" type="password" placeholder="Senha">
+
+<button onclick="login()">Entrar</button>
+
+</div>
+
+<div id="app" style="display:none">
+
+<h2>👥 Sala de Grupo</h2>
+
+<input id="roomName" placeholder="Nome da sala">
+<button onclick="createRoom()">Criar Sala</button>
+
+<div id="rooms"></div>
+
+<h2>💬 Chat</h2>
+
+<div id="chat"></div>
+
+<input id="msg" placeholder="Mensagem">
+<button onclick="sendMsg()">Enviar</button>
+
+<h2>🧠 Mapa Mental</h2>
+
+<input id="idea" placeholder="Ideia">
+<button onclick="addIdea()">Adicionar</button>
+
+<div id="mindmap"></div>
+
+<h2>📂 Upload</h2>
+
+<input type="file" id="file">
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
